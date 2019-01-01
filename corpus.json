@@ -1,0 +1,11 @@
+{
+  "path": "sudan/national/caselaw",
+  "name": "Sudan: case law",
+  "language": "ar",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "sd/national/caselaw",
+  "coverage": "1,879 judgments reported in the Sudan Law Journal and Reports (مجلة الأحكام القضائية), one file and one commit each, dated the day of judgment",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
